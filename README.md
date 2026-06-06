@@ -31,12 +31,10 @@ Total records: 150
 4. Used `.describe()` for statistical summary
 5. Created scatter plots to visualize relationships between features
 6. Created pairplot for full feature comparison
-
 ## 📈 Visualizations
 - Petal Length vs Petal Width (scatter plot)
 - Sepal Length vs Sepal Width (scatter plot)
 - Pairplot of all features
-
 ## 🎯 Conclusion
 The dataset shows clear separation between different Iris species, especially in petal measurements. This makes it useful for classification tasks in machine learning.
 
